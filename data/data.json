@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "gift": "Spotify Premium",
+    "tipo": "Suscripción",
+    "precio": 250,
+    "tiempo": "1 mes",
+    "imagen": "https://imgproxy.eneba.games/UYfEy4aE7nq4lbf5J4yu0ZywotP4jPFfHN_-5CySyzk/rs:fit:350/ar:1/czM6Ly9wcm9kdWN0/cy5lbmViYS5nYW1l/cy9wcm9kdWN0cy9V/ZVVRRlFMS0Z3N1Y5/QzZNWGxCVGtVSTJl/T3VhbW9UUER2SWFq/OFdCblNBLmpwZWc"
+  },
+  {
+    "id": 2,
+    "gift": "Netflix",
+    "tipo": "Suscripción",
+    "precio": 300,
+    "tiempo": "1 mes",
+    "imagen": "https://i0.wp.com/softkeypc.com/wp-content/uploads/2022/02/netflix.webp?fit=800%2C800&ssl=1"
+  },
+  {
+    "id": 3,
+    "gift": "Amazon Gift Card",
+    "tipo": "Tarjeta",
+    "precio": 500,
+    "tiempo": "1 mes",
+    "imagen": "https://juegosdigitalesmexico.mx/files/images/productos/1647032165-amazon-gift-card-us-25.jpg"
+  },
+  {
+    "id": 4,
+    "gift": "PlayStation Plus",
+    "tipo": "Suscripción",
+    "precio": 400,
+    "tiempo": "1 mes",
+    "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0810/803Pm8uJoZ2Cl9fJPvTaXHqG.png"
+  },
+  {
+    "id": 5,
+    "gift": "Google Play Card",
+    "tipo": "Tarjeta",
+    "precio": 200,
+    "tiempo": "1 mes",
+    "imagen": "https://www.gstatic.com/marketing-cms/assets/images/45/4d/58d01d234c169687d2e0e312d290/gp-dy-gcard-product-image-foc-digital-my-no-denom-1.png=n-w1267-h1751-fcrop64=1,00000000ffffffff-rw"
+  },
+  {
+    "id": 6,
+    "gift": "Xbox Game Pass",
+    "tipo": "Suscripción",
+    "precio": 350,
+    "tiempo": "1 mes",
+    "imagen": "https://cms-assets.xboxservices.com/assets/35/4b/354b3ddf-1b39-48c2-92d7-44e5fda75dc4.jpg?n=RE2TAjc.jpg&q=90&o=f&w=80&h=128"
+  },
+  {
+    "id": 7,
+    "gift": "Disney+",
+    "tipo": "Suscripción",
+    "precio": 280,
+    "tiempo": "1 mes",
+    "imagen": "https://abdufood.click/wp-content/uploads/2025/05/disney-plus.png"
+  },
+  {
+    "id": 8,
+    "gift": "Steam Wallet Code",
+    "tipo": "Tarjeta",
+    "precio": 600,
+    "tiempo": "1 mes",
+    "imagen": "https://m.media-amazon.com/images/I/815jDkv65fL._SL1500_.jpg"
+  },
+  {
+    "id": 9,
+    "gift": "YouTube Premium",
+    "tipo": "Suscripción",
+    "precio": 180,
+    "tiempo": "1 mes",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_821756-MPE84164492371_042025-O.webp"
+  },
+  {
+    "id": 10,
+    "gift": "Apple Music",
+    "tipo": "Suscripción",
+    "precio": 270,
+    "tiempo": "1 mes",
+    "imagen": "https://imgproxy.eneba.games/d2eqLvUQt4s13GqaPW1ynzTHMU15WFB83YfNYb6CDKs/rs:fit:350/ar:1/czM6Ly9wcm9kdWN0/cy5lbmViYS5nYW1l/cy9wcm9kdWN0cy82/S0dqcmQ5XzY2VjZp/WUFqY25JY0NLbS1K/RU92ZmtXdmtnTnhK/YWNia3NzLmpwZWc"
+  }
+]
